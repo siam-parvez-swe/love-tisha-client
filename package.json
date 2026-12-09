@@ -1,0 +1,1 @@
+{"name":"tisha-love-client","private":true,"version":"2.0.0","scripts":{"build":"node build.mjs","dev":"node dev.mjs","start":"node dev.mjs"},"engines":{"node":">=22"}}
